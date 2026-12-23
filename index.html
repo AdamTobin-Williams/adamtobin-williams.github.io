@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research and publications of [Your Name], a PhD student in Chemical Engineering at MIT.">
-  <title>[Your Name] | MIT Chemical Engineering</title>
+  <meta name="description" content="Adam Tobin-Williams is a PhD student in Chemical Engineering at MIT studying control and optimization for batteries.">
+  <title>Adam Tobin-Williams | MIT Chemical Engineering</title>
+
   <style>
     :root {
       --ink: #23252b;
@@ -35,21 +36,27 @@
     }
 
     h1 {
-      margin: 0;
+      margin: 0 0 0.5rem;
       font-size: clamp(2.25rem, 7vw, 3.75rem);
       line-height: 1.1;
     }
 
-    .subtitle { color: var(--muted); }
+    .subtitle {
+      margin-bottom: 0.25rem;
+      font-weight: 600;
+    }
 
-    nav ul {
+    .fellowships { color: var(--muted); }
+
+    nav ul, .profile-links {
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem 1.25rem;
       list-style: none;
       padding: 0;
-      margin-bottom: 0;
     }
+
+    nav ul { margin-bottom: 0; }
 
     a {
       color: var(--accent);
@@ -69,6 +76,7 @@
     h2 { margin: 0 0 0.75rem; }
     p { margin: 0 0 1rem; }
     section > :last-child { margin-bottom: 0; }
+    .work-list li + li { margin-top: 0.4rem; }
 
     footer {
       border-top: 1px solid var(--line);
@@ -78,65 +86,100 @@
     }
   </style>
 </head>
+
 <body>
   <header>
     <div class="wrap">
-      <h1>[Your Name]</h1>
+      <h1>Adam Tobin-Williams</h1>
       <p class="subtitle">PhD Student in Chemical Engineering · MIT</p>
+      <p class="fellowships">GEM Fellow · MIT Presidential Fellow</p>
 
       <nav aria-label="Main navigation">
         <ul>
-          <li><a href="#about">About</a></li>
           <li><a href="#research">Research</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#publications">Publications &amp; Theses</a></li>
+          <li><a href="#profiles">Profiles</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
-    <section id="about">
-      <h2>About</h2>
-      <p>
-        I’m a PhD student in the Department of Chemical Engineering at MIT,
-        advised by [Advisor Name]. Before coming to MIT, I earned my
-        [degree] in [field] from [university].
-      </p>
-      <!-- To add a CV, upload cv.pdf and uncomment the next line. -->
-      <!-- <p><a href="cv.pdf">Download my CV (PDF)</a></p> -->
-    </section>
-
     <section id="research">
       <h2>Research</h2>
       <p>
-        My research focuses on [topic]. I use [methods] to understand
-        [research question], with the goal of [why the work matters].
+        I’m a PhD student in Chemical Engineering at MIT, advised by
+        <a href="https://web.mit.edu/braatzgroup/">Dr. Richard Braatz</a>.
+        I study control and optimization methods for batteries. My goal is
+        to combine multiscale modeling with optimal control to make better
+        use of multifunctional materials.
       </p>
-      <ul>
-        <li><strong>[Project name]:</strong> [One sentence about what you’re investigating.]</li>
-        <li><strong>[Project name]:</strong> [One sentence about your approach or contribution.]</li>
-      </ul>
-    </section>
-
-    <section id="publications">
-      <h2>Selected Publications</h2>
-      <ul>
+      <p>I’m also working on two projects beyond my doctoral research:</p>
+      <ul class="work-list">
         <li>
-          [Authors]. “[Paper title].” <em>[Journal or conference]</em>, [Year].
-          <!-- Add a link to the DOI, preprint, or open-access paper here. -->
+          <strong>Oak Ridge National Laboratory:</strong>
+          Generative AI for atomic structure prediction.
+        </li>
+        <li>
+          <strong>Johns Hopkins University:</strong>
+          Colloidal diffusion.
         </li>
       </ul>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    <section id="education">
+      <h2>Education &amp; Teaching</h2>
+      <p>
+        At Johns Hopkins University, I completed three undergraduate majors:
+        Chemical and Biomolecular Engineering, Applied Mathematics and
+        Statistics, and Economics. I also pursued concurrent master’s degrees
+        in Chemical and Biomolecular Engineering and in Applied Mathematics
+        and Statistics.
+      </p>
+      <p>
+        I served as president of the Johns Hopkins AIChE student chapter and
+        was a teaching assistant for seven semesters.
+      </p>
+    </section>
+
+    <section id="publications">
+      <h2>Publications &amp; Theses</h2>
+      <ul class="work-list">
+        <li>
+          <a href="https://ieeexplore.ieee.org/abstract/document/10765950">Conference paper</a>
+          · IEEE Xplore
+        </li>
+        <li>
+          <a href="https://jscholarship.library.jhu.edu/items/4c1f2469-2fcc-4284-a009-e5713c305da3">Master’s thesis 1</a>
+          · Johns Hopkins University
+        </li>
+        <li>
+          <a href="https://jscholarship.library.jhu.edu/items/a7610981-01f2-432f-be51-3e3796ebfe06">Master’s thesis 2</a>
+          · Johns Hopkins University
+        </li>
+      </ul>
+    </section>
+
+    <section id="policy">
+      <h2>Science Policy</h2>
+      <p>
+        After my PhD, I plan to pursue policymaking to support scientific
+        research in critical fields.
+      </p>
+    </section>
+
+    <section id="profiles">
+      <h2>Find Me Online</h2>
+      <ul class="profile-links">
+        <li><a href="https://www.linkedin.com/in/adam-tobin-williams/">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=tVxYlxsAAAAJ&amp;hl=en">Google Scholar</a></li>
+      </ul>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">[Your Name] · Cambridge, Massachusetts</div>
+    <div class="wrap">Adam Tobin-Williams · Cambridge, Massachusetts</div>
   </footer>
 </body>
 </html>
