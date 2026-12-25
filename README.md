@@ -1,21 +1,42 @@
 # Adam Tobin-Williams — Personal Website
 
-This repository hosts my academic website. I’m a Chemical Engineering PhD
-student at MIT, a GEM Fellow, and an MIT Presidential Fellow. I work with
-[Dr. Richard Braatz](https://web.mit.edu/braatzgroup/) on control and
-optimization for batteries, with the goal of combining multiscale modeling
-and optimal control to make better use of multifunctional materials.
-
-The site also covers my research at Oak Ridge National Laboratory and Johns
-Hopkins University, my education and teaching experience, my conference
-paper and master’s theses, and my interest in science policy.
+My academic and personal website. I’m a Chemical Engineering PhD student at
+MIT, a GEM Fellow, and an MIT Presidential Fellow. I work with
+[Dr. Richard Braatz](https://web.mit.edu/braatzgroup/) on battery modeling,
+control, and optimization.
 
 **Live site:** [https://YOUR-USERNAME.github.io/](https://YOUR-USERNAME.github.io/)
 
-[LinkedIn](https://www.linkedin.com/in/adam-tobin-williams/) ·
-[Google Scholar](https://scholar.google.com/citations?user=tVxYlxsAAAAJ&hl=en)
+[Email](mailto:adamtw@mit.edu) ·
+[CV (PDF)](assets/adam-tobin-williams-cv.pdf) ·
+[Google Scholar](https://scholar.google.com/citations?user=tVxYlxsAAAAJ&hl=en) ·
+[LinkedIn](https://www.linkedin.com/in/adam-tobin-williams/)
+
+## Site map
+
+| Page | What’s there |
+| --- | --- |
+| [Home](index.html) | Short bio, headshot, CV, contact information, and an Outside the Lab section with ChemE Jeopardy and travel notes. |
+| [Research](research.html) | MIT battery research and earlier projects at Oak Ridge National Laboratory, Johns Hopkins University, and the Johns Hopkins Applied Physics Laboratory. |
+| [Selected Work](research.html#work) | Conference paper, master’s theses, presentations, and manuscripts in preparation. |
+| [Background](background.html) | Education, teaching, AIChE leadership, selected honors, entrepreneurship, and science policy interests. |
+| [News & Features](news.html) | Summaries and links for the Johns Hopkins profile and AIChE member spotlight. |
+
+[Travel Notes](index.html#travel) introduces my trips in Europe and Asia and
+is where I’ll link future travel posts. [Contact](index.html#contact) is on
+the homepage and accessible from every page’s navigation.
 
 ## Project structure
 
-- `index.html` — The website, including its styles.
-- `README.md` — Repository overview and publishing instructions.
+```text
+.
+├── index.html
+├── research.html
+├── background.html
+├── news.html
+├── style.css
+├── README.md
+└── assets/
+    ├── adam-tobin-williams.jpg
+    └── adam-tobin-williams-cv.pdf
+```
