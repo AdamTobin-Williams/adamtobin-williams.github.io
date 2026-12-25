@@ -78,6 +78,10 @@ a:focus-visible {
 
 /* Header and navigation */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
   border-top: 0.3rem solid var(--accent);
   border-bottom: 1px solid var(--border);
 }
@@ -290,4 +294,22 @@ a:focus-visible {
     max-width: 10rem;
     aspect-ratio: 1;
   }
+}
+
+/* Keep anchor links from landing behind the sticky header. */
+html {
+  scroll-padding-top: 5rem;
+}
+
+/* Allow more room when the navigation wraps on smaller screens. */
+@media (max-width: 44rem) {
+  html {
+    scroll-padding-top: 9rem;
+  }
+}
+
+/* Keep the keyboard navigation shortcut above the header. */
+.skip-link {
+  position: fixed;
+  z-index: 20;
 }
