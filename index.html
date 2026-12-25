@@ -3,183 +3,139 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Adam Tobin-Williams is a PhD student in Chemical Engineering at MIT studying control and optimization for batteries.">
+  <meta name="description" content="Adam Tobin-Williams is an MIT Chemical Engineering PhD student studying battery modeling, control, and optimization.">
   <title>Adam Tobin-Williams | MIT Chemical Engineering</title>
-
-  <style>
-    :root {
-      --ink: #23252b;
-      --muted: #555b66;
-      --accent: #921832;
-      --background: #faf9f7;
-      --line: #dedbd6;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--ink);
-      font: 1rem/1.65 system-ui, sans-serif;
-    }
-
-    .wrap {
-      max-width: 48rem;
-      margin: 0 auto;
-      padding: 0 1.25rem;
-    }
-
-    header {
-      border-top: 0.4rem solid var(--accent);
-      padding: 3rem 0 1.5rem;
-    }
-
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(2.25rem, 7vw, 3.75rem);
-      line-height: 1.1;
-    }
-
-    .subtitle {
-      margin-bottom: 0.25rem;
-      font-weight: 600;
-    }
-
-    .fellowships { color: var(--muted); }
-
-    nav ul, .profile-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.25rem;
-      list-style: none;
-      padding: 0;
-    }
-
-    nav ul { margin-bottom: 0; }
-
-    a {
-      color: var(--accent);
-      text-underline-offset: 0.18em;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 4px;
-    }
-
-    section {
-      padding: 1.5rem 0;
-      border-top: 1px solid var(--line);
-    }
-
-    h2 { margin: 0 0 0.75rem; }
-    p { margin: 0 0 1rem; }
-    section > :last-child { margin-bottom: 0; }
-    .work-list li + li { margin-top: 0.4rem; }
-
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 1.25rem 0 2rem;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body>
-  <header>
-    <div class="wrap">
-      <h1>Adam Tobin-Williams</h1>
-      <p class="subtitle">PhD Student in Chemical Engineering · MIT</p>
-      <p class="fellowships">GEM Fellow · MIT Presidential Fellow</p>
-
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="#top">Adam Tobin-Williams</a>
       <nav aria-label="Main navigation">
-        <ul>
+        <ul class="nav-links">
           <li><a href="#research">Research</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#publications">Publications &amp; Theses</a></li>
-          <li><a href="#profiles">Profiles</a></li>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section id="research">
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">MIT Chemical Engineering</p>
+        <h1 id="intro-title">Adam Tobin-Williams</h1>
+        <p class="credentials">PhD Student · GEM Fellow · MIT Presidential Fellow</p>
+        <p class="intro">
+          I study how to use models of battery materials to make better
+          decisions about how batteries operate. At MIT, I work with
+          <a href="https://web.mit.edu/braatzgroup/">Dr. Richard Braatz</a>
+          on battery modeling, control, and optimization.
+        </p>
+
+        <div class="hero-links">
+          <a class="button button-primary" href="#contact">Get in touch</a>
+          <!-- When your public email is ready, replace the button above with:
+          <a class="button button-primary" href="mailto:you@example.com">Email me</a>
+          -->
+
+          <!-- Upload assets/adam-tobin-williams-cv.pdf, then uncomment:
+          <a class="button button-secondary" href="assets/adam-tobin-williams-cv.pdf">CV (PDF)</a>
+          -->
+
+          <a href="https://scholar.google.com/citations?user=tVxYlxsAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://www.linkedin.com/in/adam-tobin-williams/">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="portrait">
+        <span class="portrait-initials" aria-hidden="true">ATW</span>
+        <!-- Upload assets/adam-tobin-williams.jpg, then replace the span above with:
+        <img src="assets/adam-tobin-williams.jpg" alt="Portrait of Adam Tobin-Williams">
+        -->
+      </div>
+    </section>
+
+    <section id="research" class="section">
       <h2>Research</h2>
+      <h3>Battery modeling and control</h3>
       <p>
-        I’m a PhD student in Chemical Engineering at MIT, advised by
-        <a href="https://web.mit.edu/braatzgroup/">Dr. Richard Braatz</a>.
-        I study control and optimization methods for batteries. My goal is
-        to combine multiscale modeling with optimal control to make better
+        My doctoral research focuses on control and optimization for batteries.
+        I aim to combine multiscale modeling with optimal control to make better
         use of multifunctional materials.
       </p>
-      <p>I’m also working on two projects beyond my doctoral research:</p>
-      <ul class="work-list">
+
+      <h3>Other research projects</h3>
+      <ul class="project-list">
         <li>
           <strong>Oak Ridge National Laboratory:</strong>
-          Focused on modeling molecular structure structures with normalizing flows with a Boltzmann Generator structure. Examined different architectures applied to different atomic interaction potentials with an original codebase. The Oak Ridge National Laboratory's Frontier supercomputer was used to run these simulations
+          Using generative AI to predict atomic structures.
         </li>
         <li>
           <strong>Johns Hopkins University:</strong>
-          Focused on modeling the diffusion of colloids on differently curved surfaces to improve fundamental understanding for complex fluid/soft matter applications (e.g. coatings, ceramics, consumer products), and for self-assembly. Used HOOMD-blue for simulations and Fresnel, Matplotlib, Pillow, and OpenCV for visualization. The Johns Hopkins supercomputer, Rockfish, and computing clusters were used to run the simulations.
+          Studying how colloidal particles diffuse.
         </li>
       </ul>
     </section>
 
-    <section id="education">
-      <h2>Education &amp; Teaching</h2>
+    <section id="work" class="section">
+      <h2>Selected Work</h2>
+      <!-- Replace the link labels with the exact titles and add years when available. -->
+      <ul class="work-list">
+        <li>
+          <a href="https://ieeexplore.ieee.org/abstract/document/10765950">Conference paper</a>
+          <span class="work-source">IEEE Xplore</span>
+        </li>
+        <li>
+          <a href="https://jscholarship.library.jhu.edu/items/4c1f2469-2fcc-4284-a009-e5713c305da3">Master’s thesis 1</a>
+          <span class="work-source">Johns Hopkins University</span>
+        </li>
+        <li>
+          <a href="https://jscholarship.library.jhu.edu/items/a7610981-01f2-432f-be51-3e3796ebfe06">Master’s thesis 2</a>
+          <span class="work-source">Johns Hopkins University</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="background" class="section">
+      <h2>Background</h2>
       <p>
-        At Johns Hopkins University, I completed three undergraduate majors:
+        At Johns Hopkins University, I completed undergraduate majors in
         Chemical and Biomolecular Engineering, Applied Mathematics and
-        Statistics, and Economics. I also pursued concurrent master’s degrees
-        in Chemical and Biomolecular Engineering and in Applied Mathematics
-        and Statistics.
+        Statistics, and Economics while pursuing concurrent master’s degrees
+        in the first two fields.
       </p>
       <p>
         I served as president of the Johns Hopkins AIChE student chapter and
         was a teaching assistant for seven semesters.
       </p>
-    </section>
-
-    <section id="publications">
-      <h2>Publications &amp; Theses</h2>
-      <ul class="work-list">
-        <li>
-          <a href="https://ieeexplore.ieee.org/abstract/document/10765950">Graph-Based Grounding in a Conversational Clinical Decision Support System</a>
-          · 2024 International Conference on Assured Autonomy (ICAA)
-        </li>
-        <li>
-          <a href="https://jscholarship.library.jhu.edu/items/4c1f2469-2fcc-4284-a009-e5713c305da3">Hamiltonian Normalizing Flows for Particle Systems</a>
-          · Johns Hopkins University for Masters of Science in Engineering in Applied Mathematics and Statistics 
-        </li>
-        <li>
-          <a href="https://jscholarship.library.jhu.edu/items/a7610981-01f2-432f-be51-3e3796ebfe06">COLLOIDAL DIFFUSION ON CURVATURE LANDSCAPES</a>
-          · Johns Hopkins University for Masters of Science in Engineering in Chemical and Biomolecular Engineering
-        </li>
-      </ul>
-    </section>
-
-    <section id="policy">
-      <h2>Science Policy</h2>
       <p>
-        After my PhD, I plan to pursue policymaking to support scientific
-        research in critical fields.
+        After my PhD, I plan to pursue science policy to help shape policies
+        that support research in critical fields.
       </p>
     </section>
 
-    <section id="profiles">
-      <h2>Find Me Online</h2>
-      <ul class="profile-links">
-        <li><a href="https://www.linkedin.com/in/adam-tobin-williams/">LinkedIn</a></li>
-        <li><a href="https://scholar.google.com/citations?user=tVxYlxsAAAAJ&amp;hl=en">Google Scholar</a></li>
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        I’m happy to hear from people interested in battery modeling and
+        control, research collaboration, or science policy.
+      </p>
+      <ul class="contact-links">
+        <!-- Replace both instances of you@example.com, then uncomment:
+        <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+        -->
+        <li><a href="https://www.linkedin.com/in/adam-tobin-williams/">Message me on LinkedIn</a></li>
       </ul>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">Adam Tobin-Williams · Cambridge, Massachusetts</div>
+  <footer class="site-footer">
+    <div class="container">Adam Tobin-Williams · Cambridge, Massachusetts</div>
   </footer>
 </body>
 </html>
